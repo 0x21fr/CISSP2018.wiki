@@ -17,5 +17,6 @@ Le but est vraiment de trouver le juste milieu, dans un document de synthèse, e
 Quelle idée de tenter de traduire “fuzzing” par exemple ! alors que le plus important est d’en comprendre de sens dans le contexte qui non intéresse. 
 
 
-L’organisation du document respecte le plan officiel du “Common Body of Knowledge” (CBK) de l’ISC2
+L’organisation du document respecte le plan officiel du “Common Body of Knowledge” (CBK) de l’ISC2 :
 
+![CISSP2018.png](https://github.com/0x21fr/CISSP2018/blob/master/CISSP2018.png)
