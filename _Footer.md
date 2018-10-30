@@ -1,0 +1,1 @@
+https://github.com/0x21fr/CISSP2018/blob/master/CISSP2018_French_Translation.pdf
