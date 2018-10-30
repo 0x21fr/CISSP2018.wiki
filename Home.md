@@ -1,4 +1,4 @@
-Welcome to the CISSP 2018 French translation wiki!
+Welcome to the CISSP 2018 French translation wiki !
 
 ## Introduction
 Ce document d’environ 60 pages est juste une synthèse des différents points abordés lors de la préparation de la certification CISSP. C’est une énumération des questions à se poser et des sujets à maîtriser. Le but ici est de réaliser un survol, plutôt exhaustif, des périmètres, sans rentrer dans le détail.
